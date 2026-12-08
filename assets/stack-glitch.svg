@@ -42,15 +42,15 @@
   </style>
 
   <!-- Split-Slice Glitching Header -->
-  <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono gh">// 02 :: TECHNICAL_STACK &amp; TOOLCHAINS</text>
+  <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono gh">// 01 :: TECHNICAL_STACK &amp; TOOLCHAINS</text>
   <g clip-path="url(#stTop)">
     <g class="tt fl">
-      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 02 :: TECHNICAL_STACK &amp; TOOLCHAINS</text>
+      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 01 :: TECHNICAL_STACK &amp; TOOLCHAINS</text>
     </g>
   </g>
   <g clip-path="url(#stBot)">
     <g class="tb fl">
-      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 02 :: TECHNICAL_STACK &amp; TOOLCHAINS</text>
+      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 01 :: TECHNICAL_STACK &amp; TOOLCHAINS</text>
     </g>
   </g>
 
@@ -61,7 +61,7 @@
   <text x="136" y="81" fill="#ffffff" font-size="12" class="mono">::  Node.js · React · Next.js · PostgreSQL · SQLite · REST APIs · WebSockets</text>
 
   <text x="12" y="106" fill="#ffffff" font-size="12" font-weight="700" class="mono">SYSTEMS &amp; OPS</text>
-  <text x="136" y="106" fill="#ffffff" font-size="12" class="mono">::  Compilers &amp; ASTs · Codegen · Win32 / C# · WARP / Sing-Box · Git &amp; CI/CD · Linux</text>
+  <text x="136" y="106" fill="#ffffff" font-size="12" class="mono">::  Compilers &amp; ASTs · Codegen · Win32 / C# · Network Routing · Git &amp; CI/CD · Linux</text>
 
   <text x="12" y="131" fill="#ffffff" font-size="12" font-weight="700" class="mono">GAME ENGINES</text>
   <text x="136" y="131" fill="#ffffff" font-size="12" class="mono">::  Bedrock Script API · Java (Fabric / NeoForge) · Custom Physics · Worldgen · Porting</text>

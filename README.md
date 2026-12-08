@@ -11,10 +11,6 @@
 </p>
 
 <p>
-  <img src="./assets/systems-glitch.svg" width="100%" alt="Selected Custom Engines, Compilers & Systems" />
-</p>
-
-<p>
   <img src="./assets/stack-glitch.svg" width="100%" alt="Technical Stack & Toolchains" />
 </p>
 

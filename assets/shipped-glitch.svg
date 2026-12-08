@@ -52,15 +52,15 @@
   </style>
 
   <!-- Split-Slice Glitching Header -->
-  <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono gh">// 03 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
+  <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono gh">// 02 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
   <g clip-path="url(#shTop)">
     <g class="tear-t fl-1">
-      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 03 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
+      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 02 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
     </g>
   </g>
   <g clip-path="url(#shBot)">
     <g class="tear-b fl-1">
-      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 03 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
+      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 02 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
     </g>
   </g>
 

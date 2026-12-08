@@ -215,12 +215,12 @@
   <text x="12" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker">5.4M+</text>
   <text x="12" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">SHIPPED DOWNLOADS</text>
 
-  <text x="218" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker-alt">4.6 ★</text>
-  <text x="218" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">1,990+ REVIEWS</text>
+  <text x="228" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker-alt">4.6 ★</text>
+  <text x="228" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">1,990+ REVIEWS</text>
 
-  <text x="418" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker">35,000+</text>
-  <text x="418" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">CORE ENGINE LOC</text>
+  <text x="432" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker">8+ TEAMS</text>
+  <text x="432" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">PARTNER STUDIOS</text>
 
-  <text x="634" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker-alt">8+ TEAMS</text>
-  <text x="634" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">PARTNER STUDIOS</text>
+  <text x="646" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker-alt">4+ YEARS</text>
+  <text x="646" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">PRODUCTION ENG.</text>
 </svg>
