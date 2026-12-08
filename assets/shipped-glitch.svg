@@ -1,16 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 490" width="880" height="490" role="img" aria-label="Shipped Releases and Studio Credits">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 342" width="880" height="342" role="img" aria-label="Shipped Releases and Studio Credits">
   <defs>
-    <pattern id="shScan" width="8" height="4" patternUnits="userSpaceOnUse">
-      <rect width="8" height="1.4" y="0" fill="#000000" fill-opacity="0.3"/>
-    </pattern>
     <clipPath id="shTop">
-      <rect x="0" y="16" width="540" height="12"/>
+      <rect x="0" y="6" width="880" height="11"/>
     </clipPath>
     <clipPath id="shBot">
-      <rect x="0" y="28" width="540" height="14"/>
-    </clipPath>
-    <clipPath id="shClip">
-      <rect x="2" y="2" width="876" height="486" rx="14"/>
+      <rect x="0" y="17" width="880" height="14"/>
     </clipPath>
   </defs>
 
@@ -22,31 +16,30 @@
     .gh { animation: gW 4.9s steps(1, end) infinite; }
     .tear-t { animation: tTop 4.9s steps(1, end) infinite; }
     .tear-b { animation: tBot 4.9s steps(1, end) infinite; }
-    .led { animation: pls 2.3s ease-in-out infinite; }
 
     @keyframes flA {
       0%, 100% { opacity: 1; }
-      46% { opacity: 0.48; }
+      46% { opacity: 0.42; }
       47% { opacity: 1; }
-      88% { opacity: 0.62; }
+      88% { opacity: 0.56; }
       89% { opacity: 1; }
     }
     @keyframes flB {
       0%, 100% { opacity: 1; }
-      21% { opacity: 0.52; }
+      21% { opacity: 0.45; }
       22% { opacity: 1; }
-      72% { opacity: 0.64; }
+      72% { opacity: 0.58; }
       73% { opacity: 1; }
     }
     @keyframes gW {
       0%, 100% { transform: translate(0,0); opacity: 0; }
-      46% { transform: translate(-6px, 0); opacity: 0.55; }
-      47.3% { transform: translate(5px, 0); opacity: 0.48; }
+      46% { transform: translate(-7px, 0); opacity: 0.52; }
+      47.3% { transform: translate(6px, 0); opacity: 0.45; }
       48.3% { opacity: 0; }
     }
     @keyframes tTop {
       0%, 100% { transform: translate(0,0); }
-      46% { transform: translate(7px, 0); }
+      46% { transform: translate(8px, 0); }
       47.3% { transform: translate(-5px, 0); }
       48.3% { transform: translate(0,0); }
     }
@@ -56,128 +49,66 @@
       47.3% { transform: translate(5px, 0); }
       48.3% { transform: translate(0,0); }
     }
-    @keyframes pls {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.28; }
-    }
   </style>
 
-  <g clip-path="url(#shClip)">
-    <rect x="2" y="2" width="876" height="486" rx="14" fill="#000000"/>
-
-    <!-- Pure White Split-Slice Glitching Header -->
-    <text x="26" y="36" fill="#ffffff" font-size="16" font-weight="800" letter-spacing="1.2" class="mono gh">// 03 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
-    <g clip-path="url(#shTop)">
-      <g class="tear-t fl-1">
-        <text x="26" y="36" fill="#ffffff" font-size="16" font-weight="800" letter-spacing="1.2" class="mono">// 03 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
-      </g>
+  <!-- Split-Slice Glitching Header -->
+  <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono gh">// 03 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
+  <g clip-path="url(#shTop)">
+    <g class="tear-t fl-1">
+      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 03 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
     </g>
-    <g clip-path="url(#shBot)">
-      <g class="tear-b fl-1">
-        <text x="26" y="36" fill="#ffffff" font-size="16" font-weight="800" letter-spacing="1.2" class="mono">// 03 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
-      </g>
+  </g>
+  <g clip-path="url(#shBot)">
+    <g class="tear-b fl-1">
+      <text x="12" y="24" fill="#ffffff" font-size="15.5" font-weight="800" letter-spacing="1.2" class="mono">// 03 :: SHIPPED_RELEASES &amp; STUDIO_CREDITS</text>
     </g>
-
-    <text x="854" y="35" text-anchor="end" fill="#ffffff" font-size="10.5" font-weight="600" letter-spacing="0.8" class="mono fl-2">
-      [ 5.4M+ DOWNLOADS // COMMERCIAL &amp; OSS ]
-    </text>
-    <rect x="24" y="50" width="832" height="1" fill="#ffffff" fill-opacity="0.32"/>
-
-    <!-- ═══ ROW 1 ═══ -->
-    <!-- 1. WildlifeCraft -->
-    <g transform="translate(24, 66)">
-      <rect x="0" y="0" width="406" height="126" rx="10" fill="#000000" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.2"/>
-      <rect x="0" y="0" width="406" height="2.5" rx="1.2" fill="#ffffff"/>
-      <circle cx="16" cy="22" r="3.2" fill="#ffffff" class="led"/>
-      <text x="26" y="25.5" fill="#ffffff" font-size="10" font-weight="700" letter-spacing="0.6" class="mono fl-1">COMPYCRAFT // EX-CONTRACTOR</text>
-      <rect x="236" y="11" width="154" height="20" rx="4" fill="#000000" stroke="#ffffff" stroke-opacity="0.55"/>
-      <text x="313" y="24.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" class="mono">★ 4.6/5 · 1,939+ REVIEWS</text>
-
-      <text x="16" y="52" fill="#ffffff" font-size="15" font-weight="700" class="sans">WildlifeCraft</text>
-      <text x="16" y="73" fill="#ffffff" font-size="11.5" class="sans">Animal behaviors, habitat spawning, animations &amp; ecosystem</text>
-      <text x="16" y="90" fill="#ffffff" font-size="11.5" class="sans">mechanics across 200+ custom species and 50+ biomes on the</text>
-      <text x="16" y="107" fill="#ffffff" font-size="11.5" class="sans">official Minecraft Marketplace.</text>
-    </g>
-
-    <!-- 2. Dimensional Backpacks -->
-    <g transform="translate(450, 66)">
-      <rect x="0" y="0" width="406" height="126" rx="10" fill="#000000" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.2"/>
-      <rect x="0" y="0" width="406" height="2.5" rx="1.2" fill="#ffffff"/>
-      <circle cx="16" cy="22" r="3.2" fill="#ffffff" class="led"/>
-      <text x="26" y="25.5" fill="#ffffff" font-size="10" font-weight="700" letter-spacing="0.6" class="mono fl-2">PIXELUSION // CONTRACTOR</text>
-      <rect x="250" y="11" width="140" height="20" rx="4" fill="#000000" stroke="#ffffff" stroke-opacity="0.55"/>
-      <text x="320" y="24.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" class="mono">★ 4.1/5 · MARKETPLACE</text>
-
-      <text x="16" y="52" fill="#ffffff" font-size="15" font-weight="700" class="sans">Dimensional Backpacks</text>
-      <text x="16" y="73" fill="#ffffff" font-size="11.5" class="sans">Physical enterable pocket-dimension rooms, dimensional rift</text>
-      <text x="16" y="90" fill="#ffffff" font-size="11.5" class="sans">stabilization, Dimensional Eater boss &amp; shared internal</text>
-      <text x="16" y="107" fill="#ffffff" font-size="11.5" class="sans">fluid and batched multi-block rendering tools.</text>
-    </g>
-
-    <!-- ═══ ROW 2 ═══ -->
-    <!-- 3. Cherry & Sakura Furniture -->
-    <g transform="translate(24, 206)">
-      <rect x="0" y="0" width="406" height="126" rx="10" fill="#000000" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.2"/>
-      <rect x="0" y="0" width="406" height="2.5" rx="1.2" fill="#ffffff"/>
-      <circle cx="16" cy="22" r="3.2" fill="#ffffff" class="led"/>
-      <text x="26" y="25.5" fill="#ffffff" font-size="10" font-weight="700" letter-spacing="0.5" class="mono fl-2">SPRING GAMES &amp; ENTITY BUILDS</text>
-      <rect x="242" y="11" width="148" height="20" rx="4" fill="#000000" stroke="#ffffff" stroke-opacity="0.55"/>
-      <text x="316" y="24.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" class="mono">264 PIECES · 106K+ LOC</text>
-
-      <text x="16" y="52" fill="#ffffff" font-size="15" font-weight="700" class="sans">Cherry &amp; Sakura Furniture</text>
-      <text x="16" y="73" fill="#ffffff" font-size="11.5" class="sans">Turnkey commercial Marketplace suite: 145 multi-block builds,</text>
-      <text x="16" y="90" fill="#ffffff" font-size="11.5" class="sans">1° sub-grid rotation, articulated screens &amp; drawers, optics,</text>
-      <text x="16" y="107" fill="#ffffff" font-size="11.5" class="sans">and zero-idle runtime across 6 locales.</text>
-    </g>
-
-    <!-- 4. Kirill Studios & Gamefam -->
-    <g transform="translate(450, 206)">
-      <rect x="0" y="0" width="406" height="126" rx="10" fill="#000000" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.2"/>
-      <rect x="0" y="0" width="406" height="2.5" rx="1.2" fill="#ffffff"/>
-      <circle cx="16" cy="22" r="3.2" fill="#ffffff" class="led"/>
-      <text x="26" y="25.5" fill="#ffffff" font-size="10" font-weight="700" letter-spacing="0.5" class="mono fl-1">KIRILL STUDIOS &amp; GAMEFAM</text>
-      <rect x="244" y="11" width="146" height="20" rx="4" fill="#000000" stroke="#ffffff" stroke-opacity="0.55"/>
-      <text x="317" y="24.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" class="mono">SNR DEV &amp; CONTRACTOR</text>
-
-      <text x="16" y="52" fill="#ffffff" font-size="15" font-weight="700" class="sans">Commercial Studio Releases</text>
-      <text x="16" y="73" fill="#ffffff" font-size="11.5" class="sans">Senior Developer at Kirill Studios &amp; Contractor at Gamefam</text>
-      <text x="16" y="90" fill="#ffffff" font-size="11.5" class="sans">(Pickade Ltd): custom gameplay systems, mob AI &amp; scripted</text>
-      <text x="16" y="107" fill="#ffffff" font-size="11.5" class="sans">mechanics tuned for locked 60 FPS on mobile &amp; console.</text>
-    </g>
-
-    <!-- ═══ ROW 3 ═══ -->
-    <!-- 5. Galacticraft -->
-    <g transform="translate(24, 346)">
-      <rect x="0" y="0" width="406" height="126" rx="10" fill="#000000" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.2"/>
-      <rect x="0" y="0" width="406" height="2.5" rx="1.2" fill="#ffffff"/>
-      <circle cx="16" cy="22" r="3.2" fill="#ffffff" class="led"/>
-      <text x="26" y="25.5" fill="#ffffff" font-size="10" font-weight="700" letter-spacing="0.6" class="mono fl-1">TEAMGALACTICRAFT // EX-DEV</text>
-      <rect x="264" y="11" width="126" height="20" rx="4" fill="#000000" stroke="#ffffff" stroke-opacity="0.55"/>
-      <text x="327" y="24.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" class="mono">3.7M+ DL · 637 ★</text>
-
-      <text x="16" y="52" fill="#ffffff" font-size="15" font-weight="700" class="sans">Galacticraft</text>
-      <text x="16" y="73" fill="#ffffff" font-size="11.5" class="sans">Modern Java Edition rewrite systems: multi-tier rockets,</text>
-      <text x="16" y="90" fill="#ffffff" font-size="11.5" class="sans">pressurized orbital space stations, oxygen life-support</text>
-      <text x="16" y="107" fill="#ffffff" font-size="11.5" class="sans">networks, lunar buggies &amp; celestial dimensions.</text>
-    </g>
-
-    <!-- 6. Decayed Reality & CWSBP -->
-    <g transform="translate(450, 346)">
-      <rect x="0" y="0" width="406" height="126" rx="10" fill="#000000" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.2"/>
-      <rect x="0" y="0" width="406" height="2.5" rx="1.2" fill="#ffffff"/>
-      <circle cx="16" cy="22" r="3.2" fill="#ffffff" class="led"/>
-      <text x="26" y="25.5" fill="#ffffff" font-size="10" font-weight="700" letter-spacing="0.5" class="mono fl-2">DECAYED TEAM // EX-DEVELOPER</text>
-      <rect x="236" y="11" width="154" height="20" rx="4" fill="#000000" stroke="#ffffff" stroke-opacity="0.55"/>
-      <text x="313" y="24.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" class="mono">1.68M+ DL · 100+ COMMITS</text>
-
-      <text x="16" y="52" fill="#ffffff" font-size="15" font-weight="700" class="sans">Decayed Reality &amp; CWSBP</text>
-      <text x="16" y="73" fill="#ffffff" font-size="11.5" class="sans">Foundational core runtime, multi-stage Wither Storm boss</text>
-      <text x="16" y="90" fill="#ffffff" font-size="11.5" class="sans">AI, block-pulling tractor beams, tentacle kinematics, and</text>
-      <text x="16" y="107" fill="#ffffff" font-size="11.5" class="sans">cross-biome player tracking across 100+ commits.</text>
-    </g>
-
-    <rect x="2" y="2" width="876" height="486" fill="url(#shScan)"/>
   </g>
 
-  <rect x="2" y="2" width="876" height="486" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <!-- 1. WildlifeCraft -->
+  <text x="12" y="58" fill="#ffffff" font-size="13" font-weight="700" class="mono fl-1">
+    WILDLIFECRAFT // COMPYCRAFT · OFFICIAL MARKETPLACE · ★ 4.6/5 (1,939+ REVIEWS)
+  </text>
+  <text x="12" y="77" fill="#ffffff" font-size="12.5" class="sans">
+    Animal behaviors, habitat spawning, animations &amp; ecosystem mechanics across 200+ custom species and 50+ biomes.
+  </text>
+
+  <!-- 2. Dimensional Backpacks -->
+  <text x="12" y="108" fill="#ffffff" font-size="13" font-weight="700" class="mono fl-2">
+    DIMENSIONAL BACKPACKS // PIXELUSION · OFFICIAL MARKETPLACE · ★ 4.1/5
+  </text>
+  <text x="12" y="127" fill="#ffffff" font-size="12.5" class="sans">
+    Physical enterable pocket-dimension rooms, rift stabilization, Dimensional Eater boss &amp; shared fluid/batching tools.
+  </text>
+
+  <!-- 3. Cherry & Sakura Furniture -->
+  <text x="12" y="158" fill="#ffffff" font-size="13" font-weight="700" class="mono fl-1">
+    CHERRY &amp; SAKURA FURNITURE // SPRING GAMES &amp; ENTITY BUILDS · 264 PIECES · 106K+ LOC
+  </text>
+  <text x="12" y="177" fill="#ffffff" font-size="12.5" class="sans">
+    Turnkey Marketplace suite: 145 multi-block builds, 1° sub-grid rotation, articulated screens/drawers &amp; zero-idle runtime.
+  </text>
+
+  <!-- 4. Kirill Studios & Gamefam -->
+  <text x="12" y="208" fill="#ffffff" font-size="13" font-weight="700" class="mono fl-2">
+    COMMERCIAL STUDIO RELEASES // KIRILL STUDIOS (SNR DEV) &amp; GAMEFAM / PICKADE LTD (CONTRACTOR)
+  </text>
+  <text x="12" y="227" fill="#ffffff" font-size="12.5" class="sans">
+    Custom gameplay architectures, mob AI, scripted items/blocks &amp; multiplayer worlds locked at 60 FPS on mobile &amp; console.
+  </text>
+
+  <!-- 5. Galacticraft -->
+  <text x="12" y="258" fill="#ffffff" font-size="13" font-weight="700" class="mono fl-1">
+    GALACTICRAFT // TEAMGALACTICRAFT · JAVA EDITION · 3.7M+ DOWNLOADS · 637 ★
+  </text>
+  <text x="12" y="277" fill="#ffffff" font-size="12.5" class="sans">
+    Modern space exploration rewrite: multi-tier rockets, pressurized orbital stations, life-support networks &amp; alien moons.
+  </text>
+
+  <!-- 6. Decayed Reality & CWSBP -->
+  <text x="12" y="308" fill="#ffffff" font-size="13" font-weight="700" class="mono fl-2">
+    DECAYED REALITY &amp; CWSBP // DECAYED TEAM · 1.68M+ DOWNLOADS · 100+ COMMITS
+  </text>
+  <text x="12" y="327" fill="#ffffff" font-size="12.5" class="sans">
+    Foundational core runtime, multi-stage Wither Storm boss AI, block-pulling tractor beams &amp; tentacle kinematics.
+  </text>
 </svg>

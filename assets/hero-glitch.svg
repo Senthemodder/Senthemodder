@@ -1,46 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 344" width="880" height="344" role="img" aria-label="Minh Lê (@Senthemodder) — Software, Systems and Game Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 246" width="880" height="246" role="img" aria-label="Minh Lê (@Senthemodder) — Software, Systems and Game Engineer">
   <defs>
-    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="topDivider" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.85"/>
-    </linearGradient>
-
-    <pattern id="crtLines" width="8" height="4" patternUnits="userSpaceOnUse">
-      <rect width="8" height="1.5" y="0" fill="#000000" fill-opacity="0.38"/>
-    </pattern>
-
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="0.75" fill="#ffffff" fill-opacity="0.14"/>
-    </pattern>
-
-    <!-- Horizontal Raster Slice Clip Bands for MINH LÊ -->
     <clipPath id="heroSliceTop">
-      <rect x="0" y="62" width="610" height="23"/>
+      <rect x="0" y="34" width="880" height="22"/>
     </clipPath>
     <clipPath id="heroSliceMid">
-      <rect x="0" y="85" width="610" height="18"/>
+      <rect x="0" y="56" width="880" height="18"/>
     </clipPath>
     <clipPath id="heroSliceLow">
-      <rect x="0" y="103" width="610" height="26"/>
+      <rect x="0" y="74" width="880" height="26"/>
     </clipPath>
-
-    <!-- Split Raster Bands for Role Subtitle -->
     <clipPath id="roleTop">
-      <rect x="0" y="132" width="620" height="11"/>
+      <rect x="0" y="106" width="880" height="11"/>
     </clipPath>
     <clipPath id="roleBot">
-      <rect x="0" y="143" width="620" height="13"/>
-    </clipPath>
-
-    <clipPath id="screenClip">
-      <rect x="2" y="2" width="876" height="340" rx="14"/>
+      <rect x="0" y="117" width="880" height="13"/>
     </clipPath>
   </defs>
 
@@ -53,27 +26,19 @@
       font-weight: 900;
       letter-spacing: 3.5px;
     }
-    .sans {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif;
-    }
 
-    /* White phosphor CRT voltage micro-flicker */
     .crt-flicker {
       animation: phosphorFlicker 6.4s steps(1, end) infinite;
     }
     .crt-flicker-alt {
       animation: phosphorFlickerAlt 5.1s steps(1, end) infinite;
     }
-
-    /* Monochrome white phosphor ghost echoes */
     .ghost-left {
       animation: burstGhostL 4.7s steps(1, end) infinite;
     }
     .ghost-right {
       animation: burstGhostR 4.7s steps(1, end) infinite;
     }
-
-    /* Co-prime raster tear slices */
     .slice-shift-a {
       animation: tearSliceA 4.7s steps(1, end) infinite;
     }
@@ -89,83 +54,56 @@
     .role-shift-bot {
       animation: tearRoleBot 5.9s steps(1, end) infinite;
     }
-
-    /* White glitch corruption streak flashes */
-    .noise-bar-1 {
-      animation: noiseFlash1 4.7s steps(1, end) infinite;
-    }
-    .noise-bar-2 {
-      animation: noiseFlash2 6.1s steps(1, end) infinite;
-    }
-    .noise-bar-3 {
-      animation: noiseFlash3 5.3s steps(1, end) infinite;
-    }
-
-    /* Terminal cursor and beacon */
     .cursor-blink {
       animation: blinkCursor 1.05s steps(1, end) infinite;
     }
-    .beacon-pulse {
-      animation: pulseBeacon 2.2s ease-in-out infinite;
-    }
-    .scan-sweep {
-      animation: sweepBeam 7.5s linear infinite;
-    }
-
-    /* Equalizer spectrum bars */
-    .eq-1 { animation: eqBounce1 1.4s steps(3, end) infinite; transform-box: fill-box; transform-origin: bottom; }
-    .eq-2 { animation: eqBounce2 1.1s steps(4, end) infinite; transform-box: fill-box; transform-origin: bottom; }
-    .eq-3 { animation: eqBounce3 1.7s steps(3, end) infinite; transform-box: fill-box; transform-origin: bottom; }
-    .eq-4 { animation: eqBounce2 1.3s steps(3, end) infinite reverse; transform-box: fill-box; transform-origin: bottom; }
-    .eq-5 { animation: eqBounce1 1.6s steps(4, end) infinite; transform-box: fill-box; transform-origin: bottom; }
-    .eq-6 { animation: eqBounce3 1.2s steps(3, end) infinite reverse; transform-box: fill-box; transform-origin: bottom; }
 
     @keyframes phosphorFlicker {
       0%, 100% { opacity: 1; }
-      14% { opacity: 0.82; }
+      14% { opacity: 0.78; }
       14.8% { opacity: 1; }
-      15.4% { opacity: 0.48; }
+      15.4% { opacity: 0.38; }
       16.1% { opacity: 1; }
-      52% { opacity: 0.88; }
+      52% { opacity: 0.85; }
       52.6% { opacity: 1; }
-      78% { opacity: 0.68; }
-      78.7% { opacity: 0.96; }
-      79.3% { opacity: 0.54; }
+      78% { opacity: 0.62; }
+      78.7% { opacity: 1; }
+      79.3% { opacity: 0.44; }
       80% { opacity: 1; }
     }
 
     @keyframes phosphorFlickerAlt {
       0%, 100% { opacity: 1; }
-      27% { opacity: 0.42; }
+      27% { opacity: 0.36; }
       27.9% { opacity: 1; }
-      66% { opacity: 0.68; }
+      66% { opacity: 0.64; }
       66.8% { opacity: 1; }
-      67.4% { opacity: 0.48; }
+      67.4% { opacity: 0.42; }
       68.2% { opacity: 1; }
     }
 
     @keyframes burstGhostL {
       0%, 100% { transform: translate(0, 0); opacity: 0; }
-      18% { transform: translate(-7px, -1px); opacity: 0.55; }
-      19.2% { transform: translate(6px, 1px); opacity: 0.45; }
-      20.3% { transform: translate(-4px, 0); opacity: 0.5; }
+      18% { transform: translate(-8px, -1px); opacity: 0.48; }
+      19.2% { transform: translate(7px, 1px); opacity: 0.38; }
+      20.3% { transform: translate(-4px, 0); opacity: 0.42; }
       21.2% { transform: translate(0, 0); opacity: 0; }
-      71% { transform: translate(-9px, 1px); opacity: 0.6; }
-      72.1% { transform: translate(5px, -2px); opacity: 0.45; }
+      71% { transform: translate(-10px, 1px); opacity: 0.52; }
+      72.1% { transform: translate(5px, -2px); opacity: 0.4; }
       73.2% { transform: translate(0, 0); opacity: 0; }
     }
 
     @keyframes burstGhostR {
       0%, 100% { transform: translate(0, 0); opacity: 0; }
-      18% { transform: translate(7px, 1px); opacity: 0.5; }
-      19.2% { transform: translate(-6px, -1px); opacity: 0.45; }
-      20.3% { transform: translate(4px, 0); opacity: 0.4; }
+      18% { transform: translate(8px, 1px); opacity: 0.45; }
+      19.2% { transform: translate(-6px, -1px); opacity: 0.38; }
+      20.3% { transform: translate(4px, 0); opacity: 0.34; }
       21.2% { transform: translate(0, 0); opacity: 0; }
-      44% { transform: translate(6px, -1px); opacity: 0.48; }
-      45.1% { transform: translate(-5px, 1px); opacity: 0.42; }
+      44% { transform: translate(6px, -1px); opacity: 0.44; }
+      45.1% { transform: translate(-5px, 1px); opacity: 0.38; }
       46% { transform: translate(0, 0); opacity: 0; }
-      71% { transform: translate(8px, -1px); opacity: 0.55; }
-      72.1% { transform: translate(-6px, 2px); opacity: 0.45; }
+      71% { transform: translate(9px, -1px); opacity: 0.5; }
+      72.1% { transform: translate(-6px, 2px); opacity: 0.4; }
       73.2% { transform: translate(0, 0); opacity: 0; }
     }
 
@@ -174,7 +112,7 @@
       18% { transform: translate(11px, 0); }
       19.2% { transform: translate(-8px, 0); }
       20.4% { transform: translate(0, 0); }
-      71% { transform: translate(-12px, 0); }
+      71% { transform: translate(-11px, 0); }
       72.3% { transform: translate(7px, 0); }
       73.2% { transform: translate(0, 0); }
     }
@@ -184,7 +122,7 @@
       31% { transform: translate(-10px, 0); }
       32.2% { transform: translate(9px, 0); }
       33.1% { transform: translate(0, 0); }
-      83% { transform: translate(13px, 0); }
+      83% { transform: translate(12px, 0); }
       84.1% { transform: translate(-6px, 0); }
       85% { transform: translate(0, 0); }
     }
@@ -214,196 +152,75 @@
       69.2% { transform: translate(0, 0); }
     }
 
-    @keyframes noiseFlash1 {
-      0%, 100% { opacity: 0; }
-      18% { opacity: 0.9; }
-      19.5% { opacity: 0; }
-      71.2% { opacity: 0.92; }
-      72.5% { opacity: 0; }
-    }
-
-    @keyframes noiseFlash2 {
-      0%, 100% { opacity: 0; }
-      31% { opacity: 0.88; }
-      32.6% { opacity: 0; }
-      83.2% { opacity: 0.9; }
-      84.4% { opacity: 0; }
-    }
-
-    @keyframes noiseFlash3 {
-      0%, 100% { opacity: 0; }
-      54% { opacity: 0.85; }
-      55.6% { opacity: 0; }
-    }
-
     @keyframes blinkCursor {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
-
-    @keyframes pulseBeacon {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.28; }
-    }
-
-    @keyframes sweepBeam {
-      0% { transform: translateY(-90px); }
-      100% { transform: translateY(380px); }
-    }
-
-    @keyframes eqBounce1 {
-      0%, 100% { transform: scaleY(0.35); }
-      50% { transform: scaleY(1); }
-    }
-    @keyframes eqBounce2 {
-      0%, 100% { transform: scaleY(0.85); }
-      50% { transform: scaleY(0.25); }
-    }
-    @keyframes eqBounce3 {
-      0%, 100% { transform: scaleY(0.5); }
-      50% { transform: scaleY(0.95); }
-    }
   </style>
 
-  <!-- Outer Pure Black CRT Bezel & Clipped Viewport -->
-  <g clip-path="url(#screenClip)">
-    <rect x="2" y="2" width="876" height="340" rx="14" fill="#000000"/>
-    <rect x="2" y="2" width="876" height="340" fill="url(#dotGrid)"/>
+  <!-- Status Readout -->
+  <text x="12" y="18" fill="#ffffff" font-size="11" font-weight="600" letter-spacing="1" class="mono crt-flicker-alt">
+    SIGNAL_LOCKED // VIETNAM (UTC+7 · EU/US OVERLAP) // OPEN TO ROLES &amp; STUDIO CONTRACTS
+  </text>
 
-    <!-- Top Telemetry Status Bar -->
-    <circle cx="38" cy="28" r="4.5" fill="#ffffff" class="beacon-pulse"/>
-    <circle cx="38" cy="28" r="8" fill="#ffffff" fill-opacity="0.22" class="beacon-pulse"/>
-    <text x="53" y="32" fill="#ffffff" font-size="11" font-weight="600" letter-spacing="0.9" class="mono">
-      SIGNAL LOCKED // VIETNAM (UTC+7) // OPEN TO ROLES &amp; STUDIO CONTRACTS
-    </text>
-
-    <text x="846" y="32" text-anchor="end" fill="#ffffff" font-size="11" font-weight="600" letter-spacing="0.8" class="mono crt-flicker-alt">
-      SYS.ID // @SENTHEMODDER
-    </text>
-
-    <rect x="28" y="46" width="824" height="1" fill="url(#topDivider)"/>
-
-    <!-- ═══ MAIN FLICKERING & SLICE-GLITCHING HEADLINE: MINH LÊ ═══ -->
-    <!-- Pure White Phosphor Ghost Echo Layers -->
-    <g class="ghost-left">
-      <text x="34" y="116" fill="#ffffff" font-size="58" class="display">MINH LÊ</text>
-    </g>
-    <g class="ghost-right">
-      <text x="34" y="116" fill="#ffffff" font-size="58" class="display">MINH LÊ</text>
-    </g>
-
-    <!-- Horizontal Raster Slice Tears (3 Independent Co-Prime Bands) -->
-    <g clip-path="url(#heroSliceTop)">
-      <g class="slice-shift-a crt-flicker">
-        <text x="34" y="116" fill="#ffffff" font-size="58" class="display">MINH LÊ</text>
-      </g>
-    </g>
-    <g clip-path="url(#heroSliceMid)">
-      <g class="slice-shift-b crt-flicker">
-        <text x="34" y="116" fill="#ffffff" font-size="58" class="display">MINH LÊ</text>
-      </g>
-    </g>
-    <g clip-path="url(#heroSliceLow)">
-      <g class="slice-shift-c crt-flicker">
-        <text x="34" y="116" fill="#ffffff" font-size="58" class="display">MINH LÊ</text>
-      </g>
-    </g>
-
-    <!-- Intermittent White Glitch Scan-Corruption Streaks -->
-    <rect x="30" y="79" width="335" height="2" fill="#ffffff" class="noise-bar-1"/>
-    <rect x="64" y="96" width="310" height="2.5" fill="#ffffff" class="noise-bar-2"/>
-    <rect x="26" y="112" width="280" height="1.8" fill="#ffffff" class="noise-bar-3"/>
-
-    <!-- Split-Slice Glitching Role Subtitle + Blinking Terminal Cursor -->
-    <g clip-path="url(#roleTop)">
-      <g class="role-shift-top crt-flicker">
-        <text x="36" y="149" fill="#ffffff" font-size="15.5" font-weight="700" letter-spacing="1.4" class="mono">
-          &gt; SOFTWARE, SYSTEMS &amp; GAME ENGINEER<tspan class="cursor-blink">_</tspan>
-        </text>
-      </g>
-    </g>
-    <g clip-path="url(#roleBot)">
-      <g class="role-shift-bot crt-flicker">
-        <text x="36" y="149" fill="#ffffff" font-size="15.5" font-weight="700" letter-spacing="1.4" class="mono">
-          &gt; SOFTWARE, SYSTEMS &amp; GAME ENGINEER<tspan class="cursor-blink">_</tspan>
-        </text>
-      </g>
-    </g>
-
-    <!-- Engineering Manifesto Lines -->
-    <text x="36" y="182" fill="#ffffff" font-size="12.5" class="mono">
-      01 | Fast ramp-up on unfamiliar codebases; building engines &amp; compilers from scratch.
-    </text>
-    <text x="36" y="203" fill="#ffffff" font-size="12.5" class="mono">
-      02 | Shipping full-stack apps, network tools &amp; commercial games across PC, mobile &amp; console.
-    </text>
-
-    <!-- Right-Side Diagnostics / Signal Telemetry Module -->
-    <g transform="translate(618, 66)">
-      <rect x="0" y="0" width="228" height="92" rx="8" fill="#000000" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1"/>
-      <rect x="0" y="0" width="3" height="92" rx="1.5" fill="#ffffff"/>
-      <text x="14" y="21" fill="#ffffff" font-size="10" font-weight="700" letter-spacing="1" class="mono">TELEMETRY // ACTIVE_NODE</text>
-      <text x="14" y="41" fill="#ffffff" font-size="13" font-weight="700" class="mono crt-flicker-alt">@Senthemodder</text>
-      <text x="14" y="59" fill="#ffffff" font-size="10.5" class="mono">TZ :: UTC+7 (EU/US OVERLAP)</text>
-      <text x="14" y="76" fill="#ffffff" font-size="10.5" class="mono">RUNTIME :: 60_FPS_LOCKED</text>
-
-      <!-- Animated White Signal Spectrum Bars -->
-      <rect x="176" y="18" width="4" height="24" rx="1" fill="#ffffff" class="eq-1"/>
-      <rect x="183" y="18" width="4" height="24" rx="1" fill="#ffffff" class="eq-2"/>
-      <rect x="190" y="18" width="4" height="24" rx="1" fill="#ffffff" class="eq-3"/>
-      <rect x="197" y="18" width="4" height="24" rx="1" fill="#ffffff" class="eq-4"/>
-      <rect x="204" y="18" width="4" height="24" rx="1" fill="#ffffff" class="eq-5"/>
-      <rect x="211" y="18" width="4" height="24" rx="1" fill="#ffffff" class="eq-6"/>
-    </g>
-
-    <!-- ═══ BOTTOM 4-CARD BENTO PROOF TELEMETRY STRIP ═══ -->
-    <!-- Card 1: 5.4M+ Downloads -->
-    <g transform="translate(34, 232)">
-      <rect x="0" y="0" width="197" height="84" rx="9" fill="#000000" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
-      <rect x="0" y="0" width="197" height="2.5" rx="1.2" fill="#ffffff"/>
-      <text x="14" y="22" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="1" class="mono">01 // SHIPPED REACH</text>
-      <text x="14" y="50" fill="#ffffff" font-size="24" font-weight="800" class="mono crt-flicker">5.4M+</text>
-      <text x="14" y="69" fill="#ffffff" font-size="10.5" class="sans">Downloads Across Platforms</text>
-    </g>
-
-    <!-- Card 2: 4.6 ★ Marketplace Rating -->
-    <g transform="translate(241, 232)">
-      <rect x="0" y="0" width="197" height="84" rx="9" fill="#000000" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
-      <rect x="0" y="0" width="197" height="2.5" rx="1.2" fill="#ffffff"/>
-      <text x="14" y="22" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="1" class="mono">02 // PLAYER RATING</text>
-      <text x="14" y="50" fill="#ffffff" font-size="24" font-weight="800" class="mono crt-flicker-alt">4.6 ★</text>
-      <text x="14" y="69" fill="#ffffff" font-size="10.5" class="sans">1,990+ Marketplace Reviews</text>
-    </g>
-
-    <!-- Card 3: 35,000+ Engine LOC -->
-    <g transform="translate(448, 232)">
-      <rect x="0" y="0" width="197" height="84" rx="9" fill="#000000" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
-      <rect x="0" y="0" width="197" height="2.5" rx="1.2" fill="#ffffff"/>
-      <text x="14" y="22" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="1" class="mono">03 // CUSTOM ENGINES</text>
-      <text x="14" y="50" fill="#ffffff" font-size="24" font-weight="800" class="mono crt-flicker">35,000+</text>
-      <text x="14" y="69" fill="#ffffff" font-size="10.5" class="sans">Core Engine &amp; Compiler LOC</text>
-    </g>
-
-    <!-- Card 4: 8+ Studios & Teams -->
-    <g transform="translate(655, 232)">
-      <rect x="0" y="0" width="191" height="84" rx="9" fill="#000000" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
-      <rect x="0" y="0" width="191" height="2.5" rx="1.2" fill="#ffffff"/>
-      <text x="14" y="22" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="1" class="mono">04 // TRACK RECORD</text>
-      <text x="14" y="50" fill="#ffffff" font-size="24" font-weight="800" class="mono crt-flicker-alt">8+ TEAMS</text>
-      <text x="14" y="69" fill="#ffffff" font-size="10.5" class="sans">Global Studios &amp; Partners</text>
-    </g>
-
-    <!-- Sweeping White Refresh Scanbeam & CRT Scanlines -->
-    <rect x="0" y="0" width="880" height="68" fill="url(#scanBeam)" class="scan-sweep"/>
-    <rect x="2" y="2" width="876" height="340" fill="url(#crtLines)"/>
-
-    <!-- Pure White Corner HUD Reticle Brackets -->
-    <path d="M 16 26 L 16 14 L 28 14" fill="none" stroke="#ffffff" stroke-width="1.8" class="crt-flicker"/>
-    <path d="M 864 26 L 864 14 L 852 14" fill="none" stroke="#ffffff" stroke-width="1.8" class="crt-flicker-alt"/>
-    <path d="M 16 318 L 16 330 L 28 330" fill="none" stroke="#ffffff" stroke-width="1.8" class="crt-flicker-alt"/>
-    <path d="M 864 318 L 864 330 L 852 330" fill="none" stroke="#ffffff" stroke-width="1.8" class="crt-flicker"/>
+  <!-- Main Glitching Display Headline: MINH LÊ -->
+  <g class="ghost-left">
+    <text x="12" y="88" fill="#ffffff" font-size="56" class="display">MINH LÊ</text>
+  </g>
+  <g class="ghost-right">
+    <text x="12" y="88" fill="#ffffff" font-size="56" class="display">MINH LÊ</text>
   </g>
 
-  <!-- Crisp Pure White Outer Hardware Frame -->
-  <rect x="2" y="2" width="876" height="340" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g clip-path="url(#heroSliceTop)">
+    <g class="slice-shift-a crt-flicker">
+      <text x="12" y="88" fill="#ffffff" font-size="56" class="display">MINH LÊ</text>
+    </g>
+  </g>
+  <g clip-path="url(#heroSliceMid)">
+    <g class="slice-shift-b crt-flicker">
+      <text x="12" y="88" fill="#ffffff" font-size="56" class="display">MINH LÊ</text>
+    </g>
+  </g>
+  <g clip-path="url(#heroSliceLow)">
+    <g class="slice-shift-c crt-flicker">
+      <text x="12" y="88" fill="#ffffff" font-size="56" class="display">MINH LÊ</text>
+    </g>
+  </g>
+
+  <!-- Split-Slice Glitching Role & Handle Line -->
+  <g clip-path="url(#roleTop)">
+    <g class="role-shift-top crt-flicker">
+      <text x="12" y="122" fill="#ffffff" font-size="14.5" font-weight="700" letter-spacing="1.3" class="mono">
+        &gt; SOFTWARE, SYSTEMS &amp; GAME ENGINEER // @SENTHEMODDER<tspan class="cursor-blink">_</tspan>
+      </text>
+    </g>
+  </g>
+  <g clip-path="url(#roleBot)">
+    <g class="role-shift-bot crt-flicker">
+      <text x="12" y="122" fill="#ffffff" font-size="14.5" font-weight="700" letter-spacing="1.3" class="mono">
+        &gt; SOFTWARE, SYSTEMS &amp; GAME ENGINEER // @SENTHEMODDER<tspan class="cursor-blink">_</tspan>
+      </text>
+    </g>
+  </g>
+
+  <!-- Bio Lines -->
+  <text x="12" y="156" fill="#ffffff" font-size="12.5" class="mono">
+    Fast ramp-up on unfamiliar codebases; building custom engines, compilers &amp; tools from scratch.
+  </text>
+  <text x="12" y="177" fill="#ffffff" font-size="12.5" class="mono">
+    Shipping backend services, desktop network tools &amp; commercial games across PC, mobile &amp; console.
+  </text>
+
+  <!-- Pure Text Telemetry Metrics Row -->
+  <text x="12" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker">5.4M+</text>
+  <text x="12" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">SHIPPED DOWNLOADS</text>
+
+  <text x="218" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker-alt">4.6 ★</text>
+  <text x="218" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">1,990+ REVIEWS</text>
+
+  <text x="418" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker">35,000+</text>
+  <text x="418" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">CORE ENGINE LOC</text>
+
+  <text x="634" y="214" fill="#ffffff" font-size="19" font-weight="800" class="mono crt-flicker-alt">8+ TEAMS</text>
+  <text x="634" y="233" fill="#ffffff" font-size="10.5" letter-spacing="0.6" class="mono">PARTNER STUDIOS</text>
 </svg>

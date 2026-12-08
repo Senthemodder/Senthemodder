@@ -1,16 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 36" width="164" height="36" role="img" aria-label="Resume CV PDF">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 26" width="140" height="26" role="img" aria-label="Resume CV PDF">
   <style>
-    .m { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-weight: 700; font-size: 11px; letter-spacing: 0.7px; }
-    .led { animation: p 2.4s ease-in-out infinite; }
+    .m { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-weight: 700; font-size: 12px; letter-spacing: 0.7px; }
     .fl { animation: f 5.1s steps(1, end) infinite; }
     .gh { animation: g 5.1s steps(1, end) infinite; }
-    @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
-    @keyframes f { 0%, 100% { opacity: 1; } 48% { opacity: 0.45; } 49.2% { opacity: 1; } 89% { opacity: 0.65; } 90% { opacity: 1; } }
-    @keyframes g { 0%, 100% { transform: translate(0,0); opacity: 0; } 48% { transform: translate(2.5px, 0); opacity: 0.6; } 49.4% { transform: translate(-2.5px, 0); opacity: 0.5; } 50.4% { opacity: 0; } }
+    @keyframes f { 0%, 100% { opacity: 1; } 48% { opacity: 0.38; } 49.2% { opacity: 1; } 89% { opacity: 0.58; } 90% { opacity: 1; } }
+    @keyframes g { 0%, 100% { transform: translate(0,0); opacity: 0; } 48% { transform: translate(3px, 0); opacity: 0.55; } 49.4% { transform: translate(-3px, 0); opacity: 0.45; } 50.4% { opacity: 0; } }
   </style>
-  <rect x="1" y="1" width="162" height="34" rx="7" fill="#000000" stroke="#ffffff" stroke-opacity="0.52" stroke-width="1.2"/>
-  <rect x="1" y="8" width="2.5" height="20" rx="1" fill="#ffffff"/>
-  <circle cx="15" cy="18" r="3.2" fill="#ffffff" class="led"/>
-  <text x="26" y="22" fill="#ffffff" class="m gh">RESUME // CV.PDF ↗</text>
-  <text x="26" y="22" fill="#ffffff" class="m fl">RESUME // CV.PDF ↗</text>
+  <text x="8" y="18" fill="#ffffff" class="m gh">[ CV / PDF ↗ ]</text>
+  <text x="8" y="18" fill="#ffffff" class="m fl">[ CV / PDF ↗ ]</text>
 </svg>
