@@ -25,17 +25,12 @@
 <br />
 
 <div align="center">
-  <img src="./assets/shipped-header.svg" width="100%" alt="Shipped Releases & Studio Credits" />
+  <a href="https://senthemodder.github.io/#featured">
+    <img src="./assets/shipped-glitch.svg" width="100%" alt="Shipped Releases & Studio Credits" />
+  </a>
 </div>
 
-| Release / Organization | Role & Studio | Scale & Verification | Core Engineering Scope |
-| :--- | :--- | :--- | :--- |
-| **[WildlifeCraft](https://www.minecraft.net/en-us/marketplace/pdp/compycraft/wildlifecraft-1.2/fd7b7f00-30cb-4f1a-a802-fd26025eaf14)** | Ex-Contractor · **CompyCraft** | `★ 4.6 / 5`<br/>`1,939+ Reviews` | Animal behaviors, habitat spawning, animations & ecosystem mechanics across 200+ species and 50+ biomes on the official Minecraft Marketplace. |
-| **[Dimensional Backpacks](https://www.minecraft.net/en-us/marketplace/pdp/pixelusion/dimensional-backpacks-add-on/daf728fe-49d3-4949-9917-7b028e571eab)** | Contractor · **Pixelusion** | `★ 4.1 / 5`<br/>Official Marketplace | Physical enterable pocket-dimension rooms, dimensional rift stabilization, *Dimensional Eater* boss & shared internal fluid/batched-entity tooling. |
-| **[Cherry & Sakura Furniture](https://entitybuilds.com)** | Contractor · **Spring Games & Entity Builds** | `264 Pieces`<br/>`106k+ LOC` | Turnkey commercial Marketplace suite: 145 multi-block builds, 1° sub-grid rotation, articulated screens/drawers, telescope optics & zero-idle runtime across 6 locales. |
-| **Commercial Studio Releases** | Snr Dev · **Kirill Studios** <br/> Contractor · **Gamefam (Pickade Ltd)** | Official Marketplace<br/>Partners | Custom gameplay architectures, mob AI, scripted items/blocks, and multiplayer world systems tuned for locked 60 FPS across mobile, Switch, console & PC. |
-| **[Galacticraft](https://github.com/TeamGalacticraft/Galacticraft)** | Ex-Developer · **TeamGalacticraft** | `3.7M+ Downloads`<br/>`637 ★` | Modern Java Edition rewrite systems: multi-tier rockets, pressurized orbital space stations, oxygen life-support networks & celestial dimensions. |
-| **[Decayed Reality & CWSBP](https://www.curseforge.com/minecraft-bedrock/addons/decayed-reality-wither-storm-replica)** | Ex-Developer · **Decayed Team** | `1.68M+ Downloads`<br/>`100+ Commits` | Foundational core runtime, multi-phase Wither Storm AI, block-pulling tractor beams, tentacle kinematics & cross-biome tracking. |
+<br />
 
 <div align="center">
   <a href="https://senthemodder.github.io/#contact">
