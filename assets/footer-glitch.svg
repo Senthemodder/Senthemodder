@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 74" width="880" height="74" role="img" aria-label="End of Transmission — Open to Roles and Studio Contracts">
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .fl { animation: flk 5.5s steps(1, end) infinite; }
+    .gh { animation: gC 5.5s steps(1, end) infinite; }
+    .cur { animation: bl 1.05s steps(1, end) infinite; }
+    @keyframes flk {
+      0%, 100% { opacity: 1; }
+      33% { opacity: 0.6; }
+      34% { opacity: 1; }
+      79% { opacity: 0.48; }
+      80% { opacity: 1; }
+    }
+    @keyframes gC {
+      0%, 100% { transform: translate(0,0); opacity: 0; }
+      33% { transform: translate(-4px, 0); opacity: 0.82; }
+      34.2% { transform: translate(3px, 0); opacity: 0.72; }
+      35.2% { opacity: 0; }
+    }
+    @keyframes bl {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+  <rect x="2" y="2" width="876" height="70" rx="12" fill="#060a12" stroke="#1e293b" stroke-width="2"/>
+  <rect x="3" y="3" width="874" height="68" rx="11" fill="none" stroke="#00f0ff" stroke-opacity="0.16" stroke-width="1"/>
+
+  <text x="26" y="31" fill="#ff0055" font-size="12" font-weight="700" letter-spacing="0.7" class="mono gh">
+    &gt; TRANSMISSION_OPEN :: DROP ME INTO A NEW STACK OR TOUGH TECHNICAL PROBLEM &amp; I'LL SHIP IT.
+  </text>
+  <text x="26" y="31" fill="#e2e8f0" font-size="12" font-weight="700" letter-spacing="0.7" class="mono fl">
+    <tspan fill="#00f0ff">&gt; TRANSMISSION_OPEN ::</tspan> DROP ME INTO A NEW STACK OR TOUGH TECHNICAL PROBLEM &amp; I'LL SHIP IT.<tspan fill="#00f0ff" class="cur"> █</tspan>
+  </text>
+
+  <text x="26" y="53" fill="#64748b" font-size="10.5" class="mono">
+    MINH LÊ (@SENTHEMODDER) <tspan fill="#38bdf8">//</tspan> VIETNAM (UTC+7 · EU/US OVERLAP) <tspan fill="#38bdf8">//</tspan> SENTHEMODDER.GITHUB.IO
+  </text>
+  <text x="854" y="53" text-anchor="end" fill="#10b981" font-size="10.5" font-weight="700" class="mono fl">
+    [ EOF // SIGNAL_OK ]
+  </text>
+</svg>
